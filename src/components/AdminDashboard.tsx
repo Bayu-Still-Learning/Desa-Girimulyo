@@ -43,7 +43,7 @@ export default function AdminDashboard() {
   if (!supabase) return <main className="wrap py-28"><div className="max-w-md"><p className="eyebrow">Panel administrasi</p><h1 className="mt-3 text-2xl font-bold tracking-tight text-ink">Supabase belum terhubung</h1><p className="mt-4 text-[14px] leading-relaxed text-zinc-500">Isi VITE_SUPABASE_URL dan VITE_SUPABASE_ANON_KEY di file .env, lalu jalankan ulang.</p><a href="#/" className="btn-ghost mt-8">Kembali ke beranda</a></div></main>
   if (!ok) return <LoginSplitCard onSuccess={() => setOk(true)}/>
   return <main className="wrap py-12"><div className="flex flex-wrap items-end justify-between gap-4"><div><p className="eyebrow">Panel administrasi</p><h1 className="mt-3 text-2xl font-bold tracking-tight text-ink sm:text-[1.9rem]">Dashboard Kepala Desa</h1></div>
-    <div className="flex gap-2"><a href="#/" className="btn-ghost !px-3 !py-2 !text-[13px]">Lihat situs</a><button className="btn-ghost !px-3 !py-2 !text-[13px]" onClick={async () => { await supabase.auth.signOut(); setOk(false) }}>Keluar</button></div></div>
+    <div className="flex gap-2"><a href="#/" className="btn-ghost !px-3 !py-2 !text-[13px]">Lihat situs</a><button className="btn-ghost !px-3 !py-2 !text-[13px]" onClick={async () => { await supabase?.auth.signOut(); setOk(false) }}>Keluar</button></div></div>
     <div className="mt-10 flex gap-1 overflow-x-auto border-b border-zinc-200/70 pb-0">{TABS.map((t, i) => <button key={t.table} onClick={() => setTab(i)} className={`shrink-0 border-b-2 px-3 py-2.5 text-[13px] font-medium transition-colors ${tab === i ? 'border-ink text-ink' : 'border-transparent text-zinc-400 hover:text-ink'}`}>{t.label}</button>)}</div>
     <div className="mt-8"><Crud c={TABS[tab]}/></div></main>
 }
