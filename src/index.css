@@ -1,0 +1,24 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{
+html{scroll-behavior:smooth;overflow-x:hidden;max-width:100%}
+body{@apply bg-bg text-ink font-body antialiased leading-relaxed;overflow-x:hidden;max-width:100%;width:100%}
+#root{overflow-x:hidden;max-width:100%;width:100%}
+h1,h2,h3{@apply font-head font-bold;letter-spacing:-.025em}
+:focus-visible{outline:2px solid #18181B;outline-offset:3px;border-radius:2px}
+::selection{background:#FEF3C7;color:#B45309}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}}
+@layer components{
+/* Permukaan editorial: putih, garis rambut 1px, tanpa shadow tebal */
+.card{@apply rounded-xl border border-zinc-200/70 bg-surface}
+/* Tombol utama: arang pekat, tanpa bayangan dekoratif */
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-lg bg-navy px-5 py-2.5 text-sm font-medium text-white transition-colors duration-200 hover:bg-navy2 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-40}
+/* Tombol sekunder: transparan + garis rambut */
+.btn-ghost{@apply inline-flex items-center justify-center gap-2 rounded-lg border border-zinc-300 bg-transparent px-5 py-2.5 text-sm font-medium text-zinc-800 transition-colors duration-200 hover:border-zinc-400 hover:bg-zinc-50 hover:text-ink}
+/* Navigasi admin: paling minimal */
+.btn-nav{@apply inline-flex items-center justify-center gap-2 rounded-lg border border-zinc-200 bg-transparent px-3 py-1.5 text-[13px] font-medium text-zinc-700 transition-colors duration-200 hover:border-zinc-300 hover:bg-zinc-50 hover:text-ink}
+.input{@apply w-full min-w-0 max-w-full rounded-lg border border-zinc-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-micro transition-colors focus:border-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-900/5}
+/* Label mikro: kecil, renggang, pucat */
+.eyebrow{@apply text-[11px] font-medium uppercase tracking-[0.16em] text-micro}
+.wrap{@apply mx-auto w-full min-w-0 max-w-7xl px-5 sm:px-8 lg:px-10}
+/* Ruang vertikal lapang khas editorial */
+.section-y{@apply py-20 sm:py-28 lg:py-32}}
