@@ -54,9 +54,9 @@ export default function PetaDesa() {
       maxZoom: 19,
     })
 
-    const cartoRoad = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-      subdomains: ['a', 'b', 'c'],
-      attribution: '© CartoDB',
+    // Roadmap (tanpa watermark API key): Google Maps Roads
+    const googleRoad = L.tileLayer('https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
+      attribution: '© Google',
       maxZoom: 19,
     })
 
@@ -114,14 +114,14 @@ export default function PetaDesa() {
       maxZoom: 19,
     })
 
-    const cartoRoad = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-      subdomains: ['a', 'b', 'c'],
-      attribution: '© CartoDB',
+    // Roadmap (tanpa watermark API key): Google Maps Roads
+    const googleRoad = L.tileLayer('https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
+      attribution: '© Google',
       maxZoom: 19,
     })
 
     if (tileMode === 'k') googleSatellite.addTo(map)
-    else cartoRoad.addTo(map)
+    else googleRoad.addTo(map)
 
     // Re-add marker layers (if removed)
     markerLayers.forEach(m => {
