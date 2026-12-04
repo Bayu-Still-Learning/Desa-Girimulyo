@@ -6,14 +6,14 @@
 const U = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=68`
 
 export const FALLBACK_KOMODITAS: Record<string, string> = {
-  // buah alpukat segar (potongan di atas talenan kayu)
-  'Alpukat Siger': U('1601039641847-7857b994d704'),
-  // hutan pegunungan tropis
-  'Agroforestri Hutan': U('1441974231531-c6227db76b6e'),
-  // kebun jagung
-  'Tumpangsari Jagung': U('1551754655-cd27e38d2076'),
-  // ngarai/hutan tropis hijau (ecotourism Gua Pandan)
-  'Agrowisata (Gua Pandan)': U('1504893524553-b855bce32c67')
+  // Alpukat Siger
+  'Alpukat Siger': 'https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=800',
+  // Wanatani Register 38 (Hutan)
+  'Agroforestri Hutan': 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800',
+  // Tumpang Sari Jagung
+  'Tumpangsari Jagung': 'https://images.unsplash.com/photo-1551754655-cd27e38d20f6?w=800',
+  // Wisata Gua
+  'Agrowisata (Gua Pandan)': 'https://images.unsplash.com/photo-1507163519048-d900fd29a0f6?w=800'
 }
 
 export const imgKomoditas = (kategori: string, fotoUrl?: string | null) =>

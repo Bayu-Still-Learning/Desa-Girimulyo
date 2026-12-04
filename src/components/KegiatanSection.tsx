@@ -31,36 +31,42 @@ function KegiatanRow({ r, onOpen, delay }: { r: Kegiatan; onOpen: () => void; de
   return <motion.li
     initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }}
     transition={{ duration: 0.5, ease: EASE, delay }}>
-    <button onClick={onOpen}
-      className="group relative w-full overflow-hidden rounded-2xl border-b border-zinc-200/80 px-5 py-6 text-left transition-colors duration-200 hover:bg-zinc-50/90 md:grid md:grid-cols-12 md:items-center md:gap-4 md:gap-6">
-      {/* Left accent bar reveal */}
-      <span aria-hidden className="absolute left-0 top-0 h-full w-1 origin-top scale-y-0 bg-amber-500 transition-transform duration-300 ease-out group-hover:scale-y-100"/>
-      {/* Kolom 1 — blok kalender tipografis */}
+    <button
+      onClick={onOpen}
+      data-magnetic
+      data-cursor="BUKA"
+      className="group relative w-full overflow-hidden border-b border-hairline px-5 py-6 text-left transition-colors duration-200 hover:bg-[#EAE6DC] md:grid md:grid-cols-12 md:items-center md:gap-4 md:gap-6"
+    >
       <div className="flex items-center gap-4 md:col-span-3">
-        <div className="flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-xl border border-zinc-200 bg-white transition-colors duration-200 group-hover:border-zinc-900">
-          <span className="text-xl font-bold leading-none text-zinc-900">{tgl}</span>
-          <span className="mt-1 text-[10px] font-semibold tracking-widest text-zinc-500">{bln}</span>
+        <div className="flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-xl border border-hairline bg-canvas">
+          <span className="text-xl font-bold leading-none text-ink">{tgl}</span>
+          <span className="mt-1 text-[10px] font-semibold tracking-widest text-micro">{bln}</span>
         </div>
         <div className="min-w-0">
-          <p className="tabular-nums text-sm font-medium text-zinc-700">{thn}</p>
-          <p className="mt-0.5 tabular-nums text-[11px] font-medium text-zinc-500">{hari} • {fmtJam(r.tanggal)} WIB</p>
+          <p className="tabular-nums text-sm font-medium text-ink">{thn}</p>
+          <p className="mt-0.5 tabular-nums text-[11px] font-medium text-micro">{hari} • {fmtJam(r.tanggal)} WIB</p>
         </div>
       </div>
-      {/* Kolom 2 — judul, deskripsi, lokasi */}
+
       <div className="mt-4 min-w-0 md:col-span-6 md:mt-0">
-        <h3 className="text-lg font-semibold text-zinc-900 transition-transform duration-200 group-hover:translate-x-1">{r.judul}</h3>
-        <p className="mt-1 line-clamp-2 text-sm text-zinc-600">{r.deskripsi}</p>
-        <p className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-medium text-zinc-500">
-          <MapPin size={13} strokeWidth={1.9} className="shrink-0"/>{r.lokasi}</p>
+        <h3 className="text-lg font-semibold text-ink transition-transform duration-200 group-hover:translate-x-1">{r.judul}</h3>
+        <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-micro">{r.deskripsi}</p>
+        <p className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-medium text-micro">
+          <MapPin size={13} strokeWidth={1.9} className="shrink-0"/>{r.lokasi}
+        </p>
       </div>
-      {/* Kolom 3 — badge + drawer trigger */}
+
       <div className="mt-4 flex items-center justify-between gap-3 md:col-span-3 md:mt-0 md:justify-end">
         {akan
-          ? <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200/90 bg-amber-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-amber-800">
-              <span aria-hidden className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-500"/>{r.status}</span>
-          : <span className="rounded-full border border-zinc-200/80 bg-zinc-100 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">{r.status}</span>}
-        <span aria-hidden className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-zinc-200 bg-white text-zinc-600 transition-all duration-200 group-hover:border-[#18181B] group-hover:bg-[#18181B] group-hover:text-white">
-          <ArrowUpRight size={16} strokeWidth={2}/></span>
+          ? <span className="inline-flex items-center gap-1.5 rounded-full border border-terracotta bg-canvas px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-terracotta">
+              <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-terracotta"/>
+              {r.status}
+            </span>
+          : <span className="rounded-full border border-hairline bg-canvas px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-micro">{r.status}</span>}
+
+        <span aria-hidden className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-hairline bg-canvas text-ink transition-transform duration-200 group-hover:rotate-[45deg]">
+          <ArrowUpRight size={16} strokeWidth={2}/>
+        </span>
       </div>
     </button>
   </motion.li>
@@ -125,7 +131,7 @@ export default function KegiatanSection() {
 
   const list = useMemo(() => filter === "Semua" ? rows : rows.filter(r => r.status === filter), [rows, filter])
 
-  return <section id="agenda" className="border-t border-zinc-200/70 bg-bg">
+  return <section id="agenda" className="border-t border-hairline bg-bg">
     <div className="wrap section-y">
       <RevealSection className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <StaggerText className="max-w-xl">

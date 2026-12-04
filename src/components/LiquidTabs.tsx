@@ -30,10 +30,10 @@ export default function LiquidTabs({ items, active, onChange, group, className =
       const on = it.key === active
       return <motion.button key={it.key} type="button" role="tab" aria-selected={on}
         onClick={() => onChange(it.key)}
-        className={`relative isolate shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-medium ${on ? 'text-white' : 'text-zinc-600 hover:text-ink'} ${itemClassName}`}
+        className={`relative isolate shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-medium ${on ? 'text-canvas' : 'text-micro hover:text-ink'} ${itemClassName}`}
         whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }} transition={LIQUID_SPRING}>
         {on && <motion.span layoutId={`liquid-${group}-${uid}`} aria-hidden
-          className="absolute inset-0 -z-10 rounded-full bg-[#18181B]"
+          className="absolute inset-0 -z-10 rounded-full bg-obsidian"
           transition={LIQUID_SPRING} style={{ originY: 0.5 }}/>}
         <span className={`relative z-10 ${on ? 'text-white' : ''}`}>{it.label}</span>
       </motion.button>
