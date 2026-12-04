@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F7F5F0"/>
+
+  <!-- Sky accents (solid) -->
+  <path d="M0 0 H1200 V420 H0 Z" fill="#F7F5F0"/>
+  <path d="M0 260 C 220 210, 420 230, 610 270 C 800 310, 980 300, 1200 250 V0 H0 Z" fill="#D97706" opacity="0.10"/>
+
+  <!-- Trees -->
+  <g>
+    <path d="M120 700 C 130 620, 180 560, 220 520 C 260 560, 310 620, 320 700 C 280 690, 160 690, 120 700 Z" fill="#2D4A3E"/>
+    <path d="M195 700 V760" stroke="#141613" stroke-width="22" opacity="0.55" stroke-linecap="round"/>
+
+    <path d="M880 705 C 890 610, 945 550, 995 510 C 1045 550, 1100 610, 1110 705 C 1065 695, 925 695, 880 705 Z" fill="#2D4A3E"/>
+    <path d="M965 705 V770" stroke="#141613" stroke-width="22" opacity="0.55" stroke-linecap="round"/>
+  </g>
+
+  <!-- Building base -->
+  <rect x="250" y="420" width="700" height="330" rx="24" fill="#141613" opacity="0.06"/>
+  <rect x="290" y="410" width="620" height="310" rx="20" fill="#F7F5F0" stroke="#141613" stroke-opacity="0.22" stroke-width="4"/>
+
+  <!-- Main facade -->
+  <rect x="330" y="450" width="540" height="220" rx="16" fill="#F7F5F0" stroke="#141613" stroke-opacity="0.18" stroke-width="3"/>
+
+  <!-- Warm accents -->
+  <rect x="340" y="450" width="120" height="220" rx="14" fill="#C85A17" opacity="0.14"/>
+  <rect x="750" y="450" width="120" height="220" rx="14" fill="#C85A17" opacity="0.14"/>
+
+  <!-- Windows grid -->
+  <g fill="#141613" opacity="0.10">
+    <rect x="390" y="500" width="70" height="42" rx="10"/>
+    <rect x="480" y="500" width="70" height="42" rx="10"/>
+    <rect x="570" y="500" width="70" height="42" rx="10"/>
+    <rect x="660" y="500" width="70" height="42" rx="10"/>
+
+    <rect x="390" y="560" width="70" height="42" rx="10"/>
+    <rect x="480" y="560" width="70" height="42" rx="10"/>
+    <rect x="570" y="560" width="70" height="42" rx="10"/>
+    <rect x="660" y="560" width="70" height="42" rx="10"/>
+  </g>
+
+  <!-- Door / entry -->
+  <rect x="565" y="560" width="110" height="95" rx="14" fill="#C85A17" opacity="0.22" stroke="#141613" stroke-opacity="0.18" stroke-width="3"/>
+
+  <!-- Walkway -->
+  <path d="M210 760 C 330 720, 470 710, 610 710 C 760 710, 900 725, 1020 760 L 1020 900 L 210 900 Z" fill="#2D4A3E" opacity="0.10"/>
+  <path d="M280 790 C 410 760, 500 760, 610 760 C 720 760, 820 770, 910 790" stroke="#C85A17" stroke-width="10" opacity="0.14" fill="none" stroke-linecap="round"/>
+
+  <!-- Trees foreground leaves -->
+  <g fill="#2D4A3E" opacity="0.75">
+    <circle cx="180" cy="600" r="28"/>
+    <circle cx="220" cy="585" r="22"/>
+    <circle cx="1000" cy="610" r="26"/>
+    <circle cx="1040" cy="595" r="20"/>
+  </g>
+
+  <!-- Tiny people silhouettes -->
+  <g fill="#141613" opacity="0.35">
+    <circle cx="460" cy="740" r="10"/>
+    <rect x="452" y="750" width="16" height="32" rx="8"/>
+    <circle cx="540" cy="735" r="9"/>
+    <rect x="532" y="745" width="16" height="34" rx="8"/>
+    <circle cx="640" cy="738" r="9"/>
+    <rect x="632" y="748" width="16" height="34" rx="8"/>
+  </g>
+
+  <!-- Editorial corners -->
+  <path d="M40 40 H160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 40 V160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1040 40 H1160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1160 40 V160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 760 V840" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 840 H160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1040 840 H1160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1160 760 V840" stroke="#141613" stroke-width="3" opacity="0.35"/>
+</svg>

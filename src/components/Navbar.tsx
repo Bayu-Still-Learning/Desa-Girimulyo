@@ -6,7 +6,7 @@ import LiquidTabs from './LiquidTabs'
 const links = [
   ['Beranda', '#beranda'],
   ['Profil', '#statistik'],
-  ['Alpukat Siger', '#alpukat'],
+  ['Potensi Desa', '#alpukat'],
   ['Agenda', '#agenda'],
   ['Layanan', '#layanan'],
   ['Peta', '#peta'],
@@ -37,11 +37,11 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full max-w-full border-b border-hairline bg-canvas">
       <div className="wrap flex h-16 items-center justify-between gap-2 sm:gap-6">
-        <a href="#beranda" className="min-w-0 shrink leading-tight" data-cursor="LIHAT">
-          <span className="block truncate font-head text-[13px] font-bold uppercase tracking-[0.1em] text-ink sm:text-sm">
+        <a href="#beranda" className="min-w-0 shrink" data-cursor="LIHAT">
+          <span className="block truncate font-head text-[13px] font-bold uppercase tracking-[0.1em] text-ink sm:text-sm leading-[1.05]">
             Desa Girimulyo
           </span>
-          <span className="mt-0.5 block truncate text-[10px] text-micro">Marga Sekampung • Lampung Timur</span>
+          <span className="mt-0.5 block truncate text-[10px] text-micro leading-tight">Marga Sekampung • Lampung Timur</span>
         </a>
 
         <nav className="hidden items-center xl:flex" aria-label="Utama">

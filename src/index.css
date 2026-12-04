@@ -106,9 +106,15 @@
 /* Leaflet muted / monochrome editorial tiles */
 /* Avoid gradients: just apply filters and solid overlays. */
 .leaflet-container{background:#F4F2EC;}
-.leaflet-tile{filter: grayscale(1) contrast(1.05) brightness(0.92);}
-.leaflet-marker-icon{filter: grayscale(0.2) contrast(1.1);}
+.leaflet-tile{filter: brightness(1.06) saturate(1.25) contrast(1.04);}
+.leaflet-marker-icon{filter:none;}
 .leaflet-container .custom-red-pin{filter:none;}
+
+/* Custom golden pin should stay full color */
+.leaflet-container .custom-golden-pin{filter:none;}
+
+/* Permanent tooltip label polish */
+.leaflet-tooltip-permanent-custom{margin:0 !important; filter:none;}
 
 /* Hero editorial highlight (STRICT NO-GRADIENT) */
 .hero-stamp-highlight{
@@ -240,6 +246,12 @@
 @keyframes heroStampBg{
   from{ transform: scaleX(0); }
   to{ transform: scaleX(1); }
+}
+
+/* Seamless infinite marquee for Kegiatan cards */
+@keyframes marqueePotensi{
+  0%{ transform: translateX(0%); }
+  100%{ transform: translateX(-50%); }
 }
 
 .hero-stamp-ticks{

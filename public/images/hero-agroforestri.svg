@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F7F5F0"/>
+
+  <!-- Sun morning -->
+  <circle cx="920" cy="170" r="78" fill="#D97706" opacity="0.95"/>
+  <circle cx="920" cy="170" r="48" fill="#D97706" opacity="0.6"/>
+
+  <!-- Distant hills -->
+  <path d="M0 430 C 140 360, 260 360, 400 420 C 540 480, 650 500, 780 470 C 910 440, 1040 360, 1200 400 L 1200 900 L 0 900 Z" fill="#2D4A3E" opacity="0.9"/>
+  <path d="M0 500 C 170 440, 330 455, 460 520 C 590 585, 710 610, 830 585 C 950 560, 1060 470, 1200 520 L 1200 900 L 0 900 Z" fill="#2D4A3E"/>
+
+  <!-- Plantation rows (simple rows) -->
+  <path d="M60 630 C 200 590, 320 600, 450 650" stroke="#F7F5F0" stroke-width="10" opacity="0.35" fill="none"/>
+  <path d="M120 690 C 260 650, 400 660, 540 710" stroke="#F7F5F0" stroke-width="10" opacity="0.3" fill="none"/>
+  <path d="M210 760 C 360 720, 520 730, 690 785" stroke="#F7F5F0" stroke-width="10" opacity="0.25" fill="none"/>
+
+  <!-- Terracotta terraces -->
+  <path d="M0 575 C 180 525, 340 540, 500 600 C 660 660, 820 680, 980 645 C 1090 620, 1150 575, 1200 560 L 1200 900 L 0 900 Z" fill="#C85A17" opacity="0.14"/>
+  <path d="M0 600 C 170 555, 330 565, 485 620 C 640 675, 800 685, 955 650 C 1070 620, 1140 590, 1200 575 L 1200 900 L 0 900 Z" fill="#C85A17" opacity="0.09"/>
+
+  <!-- Mountain silhouette -->
+  <path d="M0 520 L 170 420 L 300 500 L 430 410 L 560 520 L 720 430 L 860 520 L 1000 450 L 1200 520 L 1200 900 L 0 900 Z" fill="#141613" opacity="0.55"/>
+
+  <!-- Agroforestry markers -->
+  <g fill="#2D4A3E" opacity="0.85">
+    <circle cx="180" cy="610" r="12"/>
+    <circle cx="250" cy="590" r="10"/>
+    <circle cx="340" cy="620" r="11"/>
+    <circle cx="460" cy="600" r="9"/>
+    <circle cx="580" cy="640" r="12"/>
+    <circle cx="690" cy="620" r="10"/>
+    <circle cx="810" cy="650" r="11"/>
+    <circle cx="930" cy="630" r="10"/>
+  </g>
+
+  <!-- Editorial frame corners (subtle) -->
+  <path d="M40 40 H160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 40 V160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1040 40 H1160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1160 40 V160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 760 V840" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 840 H160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1040 840 H1160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1160 760 V840" stroke="#141613" stroke-width="3" opacity="0.35"/>
+</svg>

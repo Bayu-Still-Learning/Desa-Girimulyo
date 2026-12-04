@@ -12,11 +12,41 @@ export const seedKomoditas = [
    deskripsi: 'Lahan sela di antara pohon alpukat muda ditanami jagung dan palawija untuk ketahanan pangan keluarga.' },
  { id: 4, judul: 'Gua Pandan & Petik Buah', kategori: 'Agrowisata (Gua Pandan)', harga: '', foto_url: '', urutan: 4,
    deskripsi: 'Kunjungan ke Gua Pandan digabung dengan petik alpukat langsung di kebun warga.' }]
+
 export const seedKegiatan = [
- { id: 1, judul: 'Panen Raya Alpukat Siger', tanggal: '2026-12-20', lokasi: 'Kebun Gapoktan Sumber Jaya', status: 'Akan Datang', deskripsi: 'Petik bersama dan penimbangan hasil.' },
- { id: 2, judul: 'Musyawarah Desa', tanggal: '2026-12-12', lokasi: 'Balai Desa Girimulyo', status: 'Akan Datang', deskripsi: 'Pembahasan APBDes 2027.' },
- { id: 3, judul: 'Pelatihan Gapoktan Sumber Jaya', tanggal: '2026-11-18', lokasi: 'Balai Desa Girimulyo', status: 'Selesai', deskripsi: 'Sambung pucuk dan pemupukan alpukat.' },
- { id: 4, judul: 'Kerja Bakti Dusun', tanggal: '2026-11-08', lokasi: 'Seluruh dusun', status: 'Selesai', deskripsi: 'Pembersihan saluran dan jalan kebun.' }]
+  {
+    id: 1,
+    judul: 'Panen Raya & Bazar Hasil Bumi Desa',
+    tanggal: '2026-12-20',
+    lokasi: 'Kebun Kelompok Tani & Lapangan Balai Desa',
+    status: 'Akan Datang',
+    deskripsi: 'Panen bersama kelompok tani dan bazar produk lokal warga.',
+  },
+  {
+    id: 2,
+    judul: 'Musyawarah Desa',
+    tanggal: '2026-12-12',
+    lokasi: 'Balai Desa Girimulyo',
+    status: 'Akan Datang',
+    deskripsi: 'Pembahasan APBDes 2027.',
+  },
+  {
+    id: 3,
+    judul: 'Pelatihan Budidaya & Agroforestri Terpadu',
+    tanggal: '2026-11-18',
+    lokasi: 'Balai Desa Girimulyo',
+    status: 'Selesai',
+    deskripsi: 'Peningkatan kapasitas kelompok tani dan pengelolaan lahan desa.',
+  },
+  {
+    id: 4,
+    judul: 'Kerja Bakti Dusun',
+    tanggal: '2026-11-08',
+    lokasi: 'Seluruh dusun',
+    status: 'Selesai',
+    deskripsi: 'Pembersihan saluran dan jalan kebun.',
+  },
+]
 export const seedWarga = [
  { nik: '1807010101800001', nama: 'Sutrisno', dusun: 'Dusun 1', status: 'Terdaftar', bantuan: 'PKH' },
  { nik: '1807014505850002', nama: 'Siti Aminah', dusun: 'Dusun 3', status: 'Terdaftar', bantuan: 'Tidak ada' }]

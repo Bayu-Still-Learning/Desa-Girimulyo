@@ -140,14 +140,41 @@ export default function KegiatanSection() {
           <p className="mt-3 text-[14px] leading-relaxed text-zinc-500">Agenda resmi dan kegiatan warga Desa Girimulyo.</p>
         </StaggerText>
         <StaggerText>
-          <div className="inline-flex shrink-0 gap-1 rounded-xl bg-zinc-100 p-1" role="tablist" aria-label="Filter agenda">
+          {/* 3D Tactile Embossed Pill Tab Bar */}
+          <div
+            className="perspective-[800px] relative inline-flex shrink-0 items-center p-1.5 rounded-full bg-[#EFECE6] border border-[#E2DDD5] shadow-[inset_0_2px_5px_rgba(28,25,23,0.08),0_1px_0_rgba(255,255,255,0.9)]"
+            role="tablist"
+            aria-label="Filter agenda"
+          >
             {FILTERS.map(f => {
               const on = filter === f
-              return <button key={f} role="tab" aria-selected={on} onClick={() => setFilter(f)}
-                className={`relative rounded-lg px-3.5 py-1.5 text-xs font-medium transition-colors duration-200 ${on ? "text-white" : "text-zinc-600 hover:text-zinc-900"}`}>
-                {on && <motion.span layoutId="agenda-filter-pill" className="absolute inset-0 -z-10 rounded-lg bg-[#18181B]" transition={{ type: "spring", stiffness: 380, damping: 28, mass: 0.8 }}/>}
-                {f}
-              </button>
+              return (
+                <button
+                  key={f}
+                  role="tab"
+                  aria-selected={on}
+                  onClick={() => setFilter(f)}
+                  className="relative px-5 py-2 rounded-full text-xs focus:outline-none"
+                >
+                  {on && (
+                    <motion.span
+                      layoutId="agenda3DPill"
+                      transition={{ type: 'spring', stiffness: 400, damping: 26, mass: 0.85 }}
+                      className="absolute inset-0 rounded-full bg-gradient-to-b from-[#D96B27] to-[#B84E10] text-white border border-[#E57D3C]/50 shadow-[0_6px_14px_-2px_rgba(184,78,16,0.38),0_2px_0_#8F3907,inset_0_1.5px_1px_rgba(255,255,255,0.45)]"
+                      whileTap={{ y: 1.5, scale: 0.97 }}
+                    />
+                  )}
+                  <span
+                    className={
+                      on
+                        ? 'relative z-10 font-semibold text-white'
+                        : 'relative z-10 font-medium text-stone-600 hover:text-[#C85A17]'
+                    }
+                  >
+                    {f}
+                  </span>
+                </button>
+              )
             })}
           </div>
         </StaggerText>

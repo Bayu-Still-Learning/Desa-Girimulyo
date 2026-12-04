@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F7F5F0"/>
+
+  <!-- Warm sky -->
+  <path d="M0 0 H1200 V360 H0 Z" fill="#F7F5F0"/>
+  <path d="M0 160 C 210 120, 420 160, 620 195 C 820 230, 1020 210, 1200 165 V0 H0 Z" fill="#D97706" opacity="0.12"/>
+
+  <!-- Collaboration platform -->
+  <rect x="170" y="430" width="860" height="320" rx="28" fill="#141613" opacity="0.06"/>
+  <rect x="220" y="450" width="760" height="280" rx="22" fill="#F7F5F0" stroke="#141613" stroke-opacity="0.18" stroke-width="4"/>
+
+  <!-- Tables / stalls -->
+  <g>
+    <rect x="290" y="530" width="260" height="130" rx="18" fill="#C85A17" opacity="0.16"/>
+    <rect x="520" y="500" width="260" height="160" rx="18" fill="#2D4A3E" opacity="0.11"/>
+    <rect x="680" y="545" width="230" height="115" rx="18" fill="#C85A17" opacity="0.11"/>
+  </g>
+
+  <!-- Product blocks (solid) -->
+  <g fill="#141613" opacity="0.18">
+    <rect x="330" y="560" width="50" height="50" rx="12"/>
+    <rect x="400" y="560" width="50" height="50" rx="12"/>
+    <rect x="470" y="560" width="50" height="50" rx="12"/>
+
+    <rect x="560" y="535" width="54" height="54" rx="12"/>
+    <rect x="640" y="535" width="54" height="54" rx="12"/>
+
+    <rect x="720" y="575" width="52" height="52" rx="12"/>
+    <rect x="790" y="575" width="52" height="52" rx="12"/>
+  </g>
+
+  <!-- People silhouettes around -->
+  <g fill="#141613" opacity="0.40">
+    <circle cx="300" cy="725" r="10"/>
+    <rect x="292" y="736" width="16" height="35" rx="8"/>
+    <circle cx="420" cy="740" r="9"/>
+    <rect x="412" y="751" width="16" height="33" rx="8"/>
+    <circle cx="610" cy="735" r="10"/>
+    <rect x="602" y="746" width="16" height="34" rx="8"/>
+    <circle cx="740" cy="720" r="10"/>
+    <rect x="732" y="731" width="16" height="35" rx="8"/>
+    <circle cx="900" cy="735" r="9"/>
+    <rect x="892" y="746" width="16" height="33" rx="8"/>
+  </g>
+
+  <!-- Path / distribution routes -->
+  <path d="M220 810 C 360 760, 460 760, 600 780 C 740 800, 860 790, 980 750" stroke="#C85A17" stroke-width="12" opacity="0.16" fill="none" stroke-linecap="round"/>
+
+  <!-- Green hedge -->
+  <path d="M0 760 C 160 720, 280 730, 420 760 C 560 790, 700 790, 820 770 C 980 745, 1080 735, 1200 760 V900 H0 Z" fill="#2D4A3E" opacity="0.10"/>
+
+  <!-- Editorial corners -->
+  <path d="M40 40 H160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 40 V160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1040 40 H1160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1160 40 V160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 760 V840" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M40 840 H160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1040 840 H1160" stroke="#141613" stroke-width="3" opacity="0.35"/>
+  <path d="M1160 760 V840" stroke="#141613" stroke-width="3" opacity="0.35"/>
+</svg>
